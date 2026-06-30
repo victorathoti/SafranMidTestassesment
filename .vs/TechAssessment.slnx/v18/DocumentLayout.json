@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\TechAssessment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD18A64D-34F3-DA1C-5A2F-19FD48A044F1}|TechAssessment.Api\\TechAssessment.Api.csproj|c:\\workspace\\net profiles\\sep\\skill test project\\techassessment\\techassessment.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD18A64D-34F3-DA1C-5A2F-19FD48A044F1}|TechAssessment.Api\\TechAssessment.Api.csproj|solutionrelative:techassessment.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5542CE-3569-C402-AD4D-DD66D4A54E56}|TechAssessment.Domain\\TechAssessment.Domain.csproj|c:\\workspace\\net profiles\\sep\\skill test project\\techassessment\\techassessment.domain\\techassessment.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8C5542CE-3569-C402-AD4D-DD66D4A54E56}|TechAssessment.Domain\\TechAssessment.Domain.csproj|solutionrelative:techassessment.domain\\techassessment.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ACE9FB3-F96E-D636-09BB-386F8F322F02}|TechAssessment.Application\\TechAssessment.Application.csproj|c:\\workspace\\net profiles\\sep\\skill test project\\techassessment\\techassessment.application\\techassessment.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5ACE9FB3-F96E-D636-09BB-386F8F322F02}|TechAssessment.Application\\TechAssessment.Application.csproj|solutionrelative:techassessment.application\\techassessment.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD18A64D-34F3-DA1C-5A2F-19FD48A044F1}|TechAssessment.Api\\TechAssessment.Api.csproj|c:\\workspace\\net profiles\\sep\\skill test project\\techassessment\\techassessment.api\\techassessment.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DD18A64D-34F3-DA1C-5A2F-19FD48A044F1}|TechAssessment.Api\\TechAssessment.Api.csproj|solutionrelative:techassessment.api\\techassessment.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\TechAssessment\\TechAssessment.Api\\Program.cs",
+              "RelativeDocumentMoniker": "TechAssessment.Api\\Program.cs",
+              "ToolTip": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\TechAssessment\\TechAssessment.Api\\Program.cs",
+              "RelativeToolTip": "TechAssessment.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T04:46:51.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TechAssessment.Domain",
+              "DocumentMoniker": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\TechAssessment\\TechAssessment.Domain\\TechAssessment.Domain.csproj",
+              "RelativeDocumentMoniker": "TechAssessment.Domain\\TechAssessment.Domain.csproj",
+              "ToolTip": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\TechAssessment\\TechAssessment.Domain\\TechAssessment.Domain.csproj",
+              "RelativeToolTip": "TechAssessment.Domain\\TechAssessment.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-29T04:43:42.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TechAssessment.Application",
+              "DocumentMoniker": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\TechAssessment\\TechAssessment.Application\\TechAssessment.Application.csproj",
+              "RelativeDocumentMoniker": "TechAssessment.Application\\TechAssessment.Application.csproj",
+              "ToolTip": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\TechAssessment\\TechAssessment.Application\\TechAssessment.Application.csproj",
+              "RelativeToolTip": "TechAssessment.Application\\TechAssessment.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-29T04:43:33.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TechAssessment.Api",
+              "DocumentMoniker": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\TechAssessment\\TechAssessment.Api\\TechAssessment.Api.csproj",
+              "RelativeDocumentMoniker": "TechAssessment.Api\\TechAssessment.Api.csproj",
+              "ToolTip": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\TechAssessment\\TechAssessment.Api\\TechAssessment.Api.csproj",
+              "RelativeToolTip": "TechAssessment.Api\\TechAssessment.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-29T04:43:21.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
