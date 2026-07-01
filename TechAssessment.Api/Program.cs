@@ -1,30 +1,30 @@
-using TechAssessment.Application.Interfaces;
-using TechAssessment.Application.Services;
-using TechAssessment.Api.Middleware;
+
+using Microsoft.EntityFrameworkCore;
+using TechAssessment.Application;
+using TechAssessment.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddDbContext<AppDbContext>(opt =>opt.UseSqlServer(
+    builder.Configuration.GetConnectionString("DefaultConnection")));
+builder.Services.AddScoped<IUserService, UserService>();
 builder.Services.AddControllers();
-
-// ✅ Swagger
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-// ✅ DI
-builder.Services.AddScoped<IUserService, UserService>();
-
 var app = builder.Build();
 
-if (app.Environment.IsDevelopment())
+using (var scope = app.Services.CreateScope())
 {
-    app.UseSwagger();
-    app.UseSwaggerUI();
+    var services = scope.ServiceProvider;
+    var userService = services.GetRequiredService<IUserService>();
+
+    await userService.SeedDataAsync();
 }
 
-// ✅ Middleware
-app.UseMiddleware<LoggingMiddleware>();
+app.UseSwagger();
+app.UseSwaggerUI();
 
-app.UseHttpsRedirection();
 app.MapControllers();
 
 app.Run();
