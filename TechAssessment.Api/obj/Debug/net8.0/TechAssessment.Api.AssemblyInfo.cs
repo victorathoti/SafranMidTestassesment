@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TechAssessment.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ca69cadc2a1eff9eb08e4b3e44fdd7a8b54a084f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a64773540a3eab0efe75f6f384e4d0639de61d2d")]
 [assembly: System.Reflection.AssemblyProductAttribute("TechAssessment.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TechAssessment.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -11,6 +11,13 @@ public class UserService : IUserService
         this.context = context;
     }
 
+    /*Review the following API and:
+    ///Identify performance concerns.
+    ///Determine whether it suffers from an N+1 problem.
+    ///Explain the SQL likely generated.
+    ///Optimize the query.
+    ///Suggest database indexes.
+    /// Measure and explain expected improvements.*/
     public async Task<List<UserDto>> GetUsersAsync(int page, int pageSize)
     {
         return await context.Users

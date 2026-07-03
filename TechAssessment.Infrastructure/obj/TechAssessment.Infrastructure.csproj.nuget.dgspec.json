@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\SafranMidTestassesment\\TechAssessment.Infrastructure\\TechAssessment.Infrastructure.csproj": {}
+    "C:\\Workspace\\Net Profiles\\SEP\\SafranMidTestassesment\\TechAssessment.Infrastructure\\TechAssessment.Infrastructure.csproj": {}
   },
   "projects": {
-    "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\SafranMidTestassesment\\TechAssessment.Domain\\TechAssessment.Domain.csproj": {
+    "C:\\Workspace\\Net Profiles\\SEP\\SafranMidTestassesment\\TechAssessment.Domain\\TechAssessment.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\SafranMidTestassesment\\TechAssessment.Domain\\TechAssessment.Domain.csproj",
+        "projectUniqueName": "C:\\Workspace\\Net Profiles\\SEP\\SafranMidTestassesment\\TechAssessment.Domain\\TechAssessment.Domain.csproj",
         "projectName": "TechAssessment.Domain",
-        "projectPath": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\SafranMidTestassesment\\TechAssessment.Domain\\TechAssessment.Domain.csproj",
+        "projectPath": "C:\\Workspace\\Net Profiles\\SEP\\SafranMidTestassesment\\TechAssessment.Domain\\TechAssessment.Domain.csproj",
         "packagesPath": "C:\\Users\\di401536\\.nuget\\packages\\",
-        "outputPath": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\SafranMidTestassesment\\TechAssessment.Domain\\obj\\",
+        "outputPath": "C:\\Workspace\\Net Profiles\\SEP\\SafranMidTestassesment\\TechAssessment.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -69,14 +69,14 @@
         }
       }
     },
-    "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\SafranMidTestassesment\\TechAssessment.Infrastructure\\TechAssessment.Infrastructure.csproj": {
+    "C:\\Workspace\\Net Profiles\\SEP\\SafranMidTestassesment\\TechAssessment.Infrastructure\\TechAssessment.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\SafranMidTestassesment\\TechAssessment.Infrastructure\\TechAssessment.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Workspace\\Net Profiles\\SEP\\SafranMidTestassesment\\TechAssessment.Infrastructure\\TechAssessment.Infrastructure.csproj",
         "projectName": "TechAssessment.Infrastructure",
-        "projectPath": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\SafranMidTestassesment\\TechAssessment.Infrastructure\\TechAssessment.Infrastructure.csproj",
+        "projectPath": "C:\\Workspace\\Net Profiles\\SEP\\SafranMidTestassesment\\TechAssessment.Infrastructure\\TechAssessment.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\di401536\\.nuget\\packages\\",
-        "outputPath": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\SafranMidTestassesment\\TechAssessment.Infrastructure\\obj\\",
+        "outputPath": "C:\\Workspace\\Net Profiles\\SEP\\SafranMidTestassesment\\TechAssessment.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -98,8 +98,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\SafranMidTestassesment\\TechAssessment.Domain\\TechAssessment.Domain.csproj": {
-                "projectPath": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\SafranMidTestassesment\\TechAssessment.Domain\\TechAssessment.Domain.csproj"
+              "C:\\Workspace\\Net Profiles\\SEP\\SafranMidTestassesment\\TechAssessment.Domain\\TechAssessment.Domain.csproj": {
+                "projectPath": "C:\\Workspace\\Net Profiles\\SEP\\SafranMidTestassesment\\TechAssessment.Domain\\TechAssessment.Domain.csproj"
               }
             }
           }

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Xg3BINTs2Ao=",
+  "dgSpecHash": "woLcsHSV60o=",
   "success": true,
-  "projectFilePath": "C:\\Workspace\\Net Profiles\\SEP\\Skill test Project\\SafranMidTestassesment\\TechAssessment.Infrastructure\\TechAssessment.Infrastructure.csproj",
+  "projectFilePath": "C:\\Workspace\\Net Profiles\\SEP\\SafranMidTestassesment\\TechAssessment.Infrastructure\\TechAssessment.Infrastructure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\di401536\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\di401536\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",
